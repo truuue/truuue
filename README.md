@@ -18,7 +18,12 @@
   - Started the two **React Native (Expo)** apps, for customers and delivery drivers, with our lead dev
   - Automated billing, payment recovery and real-time stock and maintenance tracking
 - **Freelance**: websites and custom tools for small businesses, from scoping to production.
-- **Racket Hub** (side project): a tournament platform for racket sports with brackets, live ELO rankings and 4 game modes. **Go** backend with 54 endpoints on PostgreSQL, Expo mobile app.
+
+## 🧪 Side projects
+
+- **Racket Hub**: a tournament platform for racket sports with brackets, live ELO rankings and 4 game modes. **Go** backend with 54 endpoints on PostgreSQL, Expo mobile app.
+- **Loyzi**: a lightweight self-hosted rent and bills splitter for roommates. **Rust** + SQLite, installable as a PWA.
+- **DP-Rust**: a minimalist Dokploy replacement written in **Rust**.
 
 ## 🛠️ Open source
 
@@ -36,7 +41,7 @@
 `Next.js` · `Express` · `Hono` · `Bun` · `Laravel` · `Flutter` · `MongoDB` · `SQLite` · `Drizzle`
 
 **Side projects**
-`Go` · `SolidStart` · `Astro` · `Vue` · `Svelte`
+`Rust` · `Go` · `SolidStart` · `Astro` · `Vue` · `Svelte`
 
 **Tooling**
 `Git` · `GitHub Actions` · `Vitest` · `oxlint` · `Prettier` · `Bruno` · `Docusaurus` · `Coolify` · `Claude Code`
