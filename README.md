@@ -1,67 +1,50 @@
-<h1 align="center">
-    👋 Hey, I'm Noah!  
-    <br> <em>Full Stack Developer</em>
-</h1>
+<h1 align="center">Hey, I'm Noah 👋</h1>
 
 <p align="center">
-    <a href="https://www.linkedin.com/in/noah-vernhet/" target="_blank" rel="noreferrer noopener">
-        <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
-    <a href="https://noahvernhet.com/" target="_blank" rel="noreferrer noopener">
-        <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logoColor=white" />
-    </a>
+  <strong>Full-stack TypeScript developer</strong> · Toulouse, France<br>
+  APIs, web apps and mobile apps, from first spec to production.
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/noah-vernhet/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://noahvernhet.com/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=astro&logoColor=white" alt="Website"></a>
+</p>
 
-## 👨‍💻 About Me
+## 🚗 What I'm working on
 
-I’m Noah — a **Full Stack Developer** focused on building  
-**fast**, **scalable**, and **minimal** digital experiences.
+- **V-LOC** (full-time): a SaaS platform for renting licence-free electric vehicles. 5 apps, 8 agencies, 415 vehicles, built by a team of 3.
+  - Designed and built most of the central **NestJS / TypeORM** API that serves the web, mobile and back-office apps
+  - Rebuilt the fleet back office and the customer booking site in **React**
+  - Started the two **React Native (Expo)** apps, for customers and delivery drivers, with our lead dev
+  - Automated billing, payment recovery and real-time stock and maintenance tracking
+- **Freelance**: websites and custom tools for small businesses, from scoping to production.
+- **Racket Hub** (side project): a tournament platform for racket sports with brackets, live ELO rankings and 4 game modes. **Go** backend with 54 endpoints on PostgreSQL, Expo mobile app.
 
-I work with **modern stacks**, clean design principles, and a strong preference for  
-**performance-first development**.
+## 🛠️ Open source
 
-I love:
-- ⚡ Fast UIs  
-- 🧠 Clean architecture  
-- 🛠️ Lightweight backend systems  
-- 🎨 Minimal, functional interfaces  
+| Project | What it does |
+|---|---|
+| [terminal_toolkit](https://github.com/truuue/terminal_toolkit) | Zsh toolkit to manage projects in a local workspace |
+| [qrcode-generator-macos](https://github.com/truuue/qrcode-generator-macos) | Turn any URL into a QR code PNG and open it |
 
----
+## 🧩 Stack
 
-## 🧩 Tech Stack
+**Every day**
+`TypeScript` · `Node.js` · `NestJS` · `React` · `React Native (Expo)` · `Vite` · `TailwindCSS` · `MySQL` · `PostgreSQL` · `Docker`
 
-**Languages**  
-`JavaScript` • `TypeScript` • `Go` • `PHP` • `Python`
+**Also shipped with**
+`Next.js` · `Express` · `Hono` · `Bun` · `Laravel` · `Flutter` · `MongoDB` · `SQLite` · `Drizzle`
 
-**Frameworks & Libraries**  
-`React` • `Vite` • `Next.js` • `Vue` • `Nuxt` • `Svelte` • `Astro` • `Hono` • `Laravel` • `TailwindCSS`
+**Side projects**
+`Go` · `SolidStart` · `Astro` · `Vue` · `Svelte`
 
-**Databases**  
-`PostgreSQL` • `MongoDB` • `MySQL` • `SQLite`
+**Tooling**
+`Git` · `GitHub Actions` · `Vitest` · `oxlint` · `Prettier` · `Bruno` · `Docusaurus` · `Coolify` · `Claude Code`
 
-**Tools**  
-`Git` • `Docker` • `Prettier` • `Postman` • `Bruno`
+## ⚙️ How I work
 
-**Runtime environment**  
-`Bun` • `Node.js`
+- Performance and SEO from day one, not as a cleanup pass
+- Tests, linting and docs are part of the feature: Vitest, oxlint, Docusaurus
+- Claude Code every day, with agents and MCP servers in my dev workflow
 
-**OS**  
-`Linux` • `macOS`
-
----
-
-## 🚀 What I Do
-
-- Build **high-performance web apps**
-- Craft **clean + minimal UI**
-- Develop **APIs & backend systems**
-- Experiment, learn, and push new tech **beyond the basics**
-- Work on **open-source** & side projects
-
----
-
-<h3 align="center">
-  🚧 Always building, always improving.
-</h3>
+<p align="center"><em>Open to freelance projects. Say hi on LinkedIn.</em></p>
